@@ -1,4 +1,4 @@
-#SOLID Kata: Mastering Clean Code
+# SOLID Kata: Mastering Clean Code
 
 This repository is a hands-on laboratory dedicated to learning and practicing **SOLID Principles** in Java. The goal is to transform "fragile" code into "robust" software through iterative refactoring exercises.
 
